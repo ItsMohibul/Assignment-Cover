@@ -1,0 +1,110 @@
+/* Template 1: Classic Academic */
+#coverPagePreview {
+    border: none;
+    padding: 30px;
+}
+
+.template-template1 .inner-border {
+    border: thick double #2c3e9e;
+    height: 100%;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: column;
+}
+
+.template-template1 .logo-section {
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.template-template1 .logo-section img {
+    max-width: 100px;
+    max-height: 100px;
+    margin-bottom: 5px;
+}
+
+.template-template1 .college-name {
+    font-size: 28px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 5px;
+}
+
+.template-template1 .department-name {
+    font-size: 20px;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.template-template1 .title-section {
+    background: white;
+    border: 1px solid #2c3e9e;
+    border-radius: 15px;
+    padding: 10px 25px;
+    margin-bottom: 15px;
+}
+
+.template-template1 .title-heading {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2c3e9e;
+    text-align: center;
+    margin-bottom: 5px;
+}
+
+.template-template1 .title-heading-2 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #2c3e9e;
+    text-align: center;
+    margin: 5px 0;
+}
+
+.template-template1 .title-content {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #000;
+}
+
+.template-template1 .submitted-by, 
+.template-template1 .submitted-to {
+    border: 1px solid #2c3e9e;
+    border-radius: 10px;
+    padding: 5px 20px;
+    margin-bottom: 12px;
+}
+
+.template-template1 .submitted-by {
+  width: 65%;
+}
+
+.template-template1 .submitted-to {
+  width: 65%;
+  margin-left: auto;
+}
+
+.template-template1 .section-heading {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2c3e9e;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.template-template1 .info-line {
+    font-size: 15px;
+    margin-bottom: 8px;
+    color: #000;
+}
+
+.template-template1 .submission-date {
+    background: #f0f0f0;
+    border: 1px solid #2c3e9e;
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 12px;
+}

@@ -1,0 +1,116 @@
+/* Template 2: Modern Minimal */
+#coverPagePreview {
+    border: none;
+    padding: 30px;
+    /* background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); */
+}
+
+.template-template2 .inner-border {
+    background: white;
+    height: 100%;
+    padding: 15px 30px;
+    display: flex;
+    flex-direction: column;
+    /* border-radius: 20px; */
+    /* box-shadow: 0 10px 30px rgba(0,0,0,0.2); */
+}
+
+
+.template-template2 .logo-section {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.template-template2 .logo-section img {
+    max-width: 100px;
+    max-height: 100px;
+    margin-bottom: 5px;
+    border-radius: 50%;
+}
+
+.template-template2 .college-name {
+    font-size: 28px;
+    font-weight: 300;
+    color: #333;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+.template-template2 .department-name {
+    font-size: 18px;
+    color: #667eea;
+    margin-bottom: 15px;
+    font-weight: 300;
+    text-transform: uppercase;
+}
+
+.template-template2 .title-section {
+    background: linear-gradient(135deg, #667eea10 0%, #764ba210 100%);
+    border-radius: 15px;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+}
+
+.template-template2 .title-heading {
+    font-size: 20px;
+    font-weight: 600;
+    color: #667eea;
+    margin-bottom: 8px;
+}
+
+.template-template2 .title-heading-2 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-top: 5px;
+  color: #667eea;
+}
+
+.template-template2 .title-content {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.template-template2 .submitted-by,
+.template-template2 .submitted-to {
+    border-left: 4px solid #667eea;
+    padding: 13px 15px;
+    margin-bottom: 10px;
+    background: #f8f9ff;
+}
+
+.template-template2 .section-heading {
+    font-size: 18px;
+    font-weight: 600;
+    color: #667eea;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.template-template2 .info-line {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.template-template2 .info-line:before {
+    content: "•";
+    color: #667eea;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.template-template2 .submission-date {
+    background: #667eea;
+    color: white;
+    border-radius: 8px;
+    padding: 12px;
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    margin-top: auto;
+    margin-bottom: 6px;
+}

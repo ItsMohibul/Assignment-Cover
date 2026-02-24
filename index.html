@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Assignment Cover Page Generator</title>
+    <!-- Font-Awesome CDN-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <!-- Google Fonts for Bengali -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <!--Main stylesheet-->
+    <link rel="stylesheet" href="css/style.css" type="text/css" media="all" />
+    <!-- টেমপ্লেট স্টাইল লোড করার জন্য লিংক -->
+    <link
+      id="activeTemplateStyle"
+      rel="stylesheet"
+      href="templates/template1.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>📄 Assignment Cover Page Generator</h1>
+        <p>Choose from multiple professional templates</p>
+      </header>
+
+      <div class="main-content">
+        <div class="form-section">
+          <h2>Fill in Your Details</h2>
+
+          <!-- টেমপ্লেট সিলেক্টর -->
+          <div class="template-selector">
+            <label>🎨 Choose Template Style:</label>
+            <div class="template-options">
+              <div class="template-option active" data-template="template1">
+                <span>📘</span>
+                <strong>Classic Academic</strong>
+                <small>Traditional design</small>
+              </div>
+              <div class="template-option" data-template="template2">
+                <span>🎯</span>
+                <strong>Modern Minimal</strong>
+                <small>Clean & simple</small>
+              </div>
+              <div class="template-option" data-template="template3">
+                <span>✨</span>
+                <strong>Elegant Gold</strong>
+                <small>Premium look</small>
+              </div>
+              <div class="template-option" data-template="template4">
+                <span>🌊</span>
+                <strong>Professional Blue</strong>
+                <small>Corporate style</small>
+              </div>
+            </div>
+          </div>
+
+          <form id="coverPageForm">
+            <div class="form-group">
+              <label for="collegeLogo">College Logo *</label>
+              <input type="file" id="collegeLogo" accept="image/*" required />
+              <div id="logoPreview" class="logo-preview"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="collegeName">College Name *</label>
+              <input
+                type="text"
+                id="collegeName"
+                placeholder="e.g., Gopalganj Government College"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="departmentName">Department Name *</label>
+              <input
+                type="text"
+                id="departmentName"
+                placeholder="e.g., Department of Economics"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="assignmentTitle">Assignment Title *</label>
+              <textarea
+                id="assignmentTitle"
+                rows="3"
+                placeholder="Enter your assignment title"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="studentName">Student Name *</label>
+              <input
+                type="text"
+                id="studentName"
+                placeholder="e.g., Mohibul Islam"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="rollNumber">Roll Number *</label>
+              <input
+                type="text"
+                id="rollNumber"
+                placeholder="e.g., 2422xxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="session">Session *</label>
+              <input
+                type="text"
+                id="session"
+                placeholder="e.g., 2024 - 25"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="courseTitle">Course Title *</label>
+              <input
+                type="text"
+                id="courseTitle"
+                placeholder="e.g., Microeconomics"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="courseCode">Course Code *</label>
+              <input
+                type="text"
+                id="courseCode"
+                placeholder="e.g., 212201"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="professorName">Submitted To (Professor Name) *</label>
+              <input
+                type="text"
+                id="professorName"
+                placeholder="e.g., Professor Md. Aminul Islam"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="professorDepartment">Professor Department *</label>
+              <input
+                type="text"
+                id="professorDepartment"
+                placeholder="e.g., Department of Economics"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="professorCollege">Professor College *</label>
+              <input
+                type="text"
+                id="professorCollege"
+                placeholder="e.g., Gopalganj Government College"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="submissionDate">Date of Submission *</label>
+              <input type="date" id="submissionDate" />
+            </div>
+
+            <button type="submit" class="submit-btn">
+              <span>🎨 Generate Cover Page</span>
+            </button>
+          </form>
+        </div>
+
+        <div class="preview-section">
+          <h2>Preview</h2>
+          <div id="preview" class="preview-container">
+            <div class="preview-placeholder">
+              <svg
+                width="100"
+                height="100"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
+                ></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+              </svg>
+              <p>Fill the form to see preview</p>
+            </div>
+          </div>
+          <button id="downloadBtn" class="download-btn" style="display: none">
+            <span>⬇️ Download PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Footer Section -->
+      <footer class="footer">
+        <div class="footer-container">
+          <div class="footer-content">
+            <div class="footer-info">
+              <h3>Assignment Cover Page Generator</h3>
+              <p>
+                Create professional assignment cover pages with multiple
+                templates
+              </p>
+            </div>
+
+            <div class="footer-links">
+              <h4>Connect with Me</h4>
+              <div class="social-links">
+                <a
+                  href="https://facebook.com/mohibulislam.me"
+                  target="_blank"
+                  class="social-link"
+                  title="Facebook"
+                >
+                  <i class="fab fa-facebook-f"></i>
+                  <span>Facebook</span>
+                </a>
+
+                <a
+                  href="mailto:mohibul0031@gmail.com"
+                  class="social-link"
+                  title="Email"
+                >
+                  <i class="far fa-envelope"></i>
+                  <span>Email</span>
+                </a>
+
+                <a
+                  href="https://mohibulislam.netlify.app/"
+                  target="_blank"
+                  class="social-link"
+                  title="Website"
+                >
+                  <i class="fas fa-globe"></i>
+                  <span>Website</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer-bottom">
+            <div class="copyright">
+              <p>
+                &copy; 2026 Assignment Cover Page Generator. All rights
+                reserved.
+              </p>
+            </div>
+            <div class="developer-credit">
+              <p>
+                Developed with ❤️ by
+                <a href="https://mohibulislam.netlify.app/" target="_blank">Mohibul Islam</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script src="js/template-manager.js"></script>
+    <script src="js/main.js" type="text/javascript" charset="utf-8"></script>
+  </body>
+</html>
